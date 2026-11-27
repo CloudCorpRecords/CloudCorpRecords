@@ -13,7 +13,7 @@ Replit Ambassador since September 2025 (top 1% Replit user). I also teach this w
 - **Internet of Things: 1,013 tools built and parity-validated, 482 published and verified live** on GitHub, npm, GHCR and the MCP Registry (scoreboard as of Nov 16, 2026 — built and published are separate numbers on purpose, and the published count moves only on verified read-back)
 - **779 public repos** on this profile: the tool fleet, products, indexes, and prototypes I built to prove a point before an interview ever asked
 - **Greenlight: 1,268 tests, 33 MCP tools**, plus an [Agent Policy Index](https://cloudcorprecords.github.io/greenlight/policy.html) mapping how repos gate or ban agent contributions
-- **Xod v1.1.6** shipped and verified; **Greenlight v0.26.0** is the current release
+- **Xod v1.1.43** shipped and verified; **Greenlight v0.27.3** is the current release
 
 **Try the flagship in one command:** `npx @reneturcios/greenlight` — or `docker run --rm -i ghcr.io/cloudcorprecords/greenlight mcp`
 
@@ -62,7 +62,7 @@ I track every application and every open-source PR in public. The **[Job Search 
 
 <a href="https://github.com/CloudCorpRecords/xod"><img src="https://github.com/CloudCorpRecords/xod/raw/main/docs/media/moon.gif" width="160" alt="Xod's moon companion"></a>
 
-[**Download for Mac**](https://github.com/CloudCorpRecords/xod/releases/latest) (current release: [v1.1.6](https://github.com/CloudCorpRecords/xod/releases/tag/v1.1.6)) · [Contribute](https://github.com/CloudCorpRecords/xod/blob/main/.github/CONTRIBUTING.md) · [Discussions](https://github.com/CloudCorpRecords/xod/discussions) · [Roadmap](https://github.com/CloudCorpRecords/xod/blob/main/docs/ROADMAP.md)
+[**Download for Mac**](https://github.com/CloudCorpRecords/xod/releases/latest) (current release: [v1.1.43](https://github.com/CloudCorpRecords/xod/releases/tag/v1.1.43)) · [Contribute](https://github.com/CloudCorpRecords/xod/blob/main/.github/CONTRIBUTING.md) · [Discussions](https://github.com/CloudCorpRecords/xod/discussions) · [Roadmap](https://github.com/CloudCorpRecords/xod/blob/main/docs/ROADMAP.md)
 
 `Python` `Electron` `MCP` `MLX` `Ollama`
 
@@ -93,9 +93,9 @@ I track every application and every open-source PR in public. The **[Job Search 
 
 **The pre-flight and coordination layer for open-source contribution.** It answers the questions no other tool answers: is this issue secretly taken, does this repo's policy allow your PR, who else is racing you. Timeline X-Ray deep-verifies issues against their timelines; friction scores and an Agent Policy Index decode each repo's gates; PR Radar clusters duplicate and competing PRs across a repo's whole queue; PR Brief writes an evidence-verified review brief for any PR. Racecheck searches open PRs by problem words, so a competing PR does not stay hidden just because it never linked the issue. Ships as a CLI and an MCP server with 33 tools, born from vetting real issues by hand, then automated end to end. 1,268 tests, CI green on Node 20 and 24.
 
-[**Release v0.26.0**](https://github.com/CloudCorpRecords/greenlight/releases/tag/v0.26.0)
+[**Release v0.27.3**](https://github.com/CloudCorpRecords/greenlight/releases/tag/v0.27.3)
 
-**Set up your agent in one command:** `npx @reneturcios/greenlight init --agent claude-code` (also Cursor, Copilot, Windsurf, Cline). Prefer containers? All five tools ship as images: `docker run --rm -i ghcr.io/cloudcorprecords/greenlight:0.26.0 mcp`. The toolkit packages are on npm under `@reneturcios/` and listed in the [official MCP Registry](https://registry.modelcontextprotocol.io) as io.github.CloudCorpRecords/greenlight, prwatch, claimcheck, gatefile, shipcheck, cidiff and reprocheck.
+**Set up your agent in one command:** `npx @reneturcios/greenlight init --agent claude-code` (also Cursor, Copilot, Windsurf, Cline). Prefer containers? All five tools ship as images: `docker run --rm -i ghcr.io/cloudcorprecords/greenlight:0.27.3 mcp`. The toolkit packages are on npm under `@reneturcios/` and listed in the [official MCP Registry](https://registry.modelcontextprotocol.io) as io.github.CloudCorpRecords/greenlight, prwatch, claimcheck, gatefile, shipcheck, cidiff and reprocheck.
 
 It also runs the pipeline after the verdict: claim comments with repo conventions baked in, CI pre-flight that runs a repo's checks locally before you push, CI failure triage (yours vs pre-existing), review-response triage (real findings vs bot noise, drafts only), a maintainer guard Action with opt-in Autopilot labels, repo digests that arbitrate duplicate-PR races, a PR babysitter that watches your open PRs, honest base-vs-head test verification, and evidence packs that cite every claim they make.
 
@@ -150,7 +150,7 @@ Both flagship projects are MIT-licensed and open to contributors of every level,
 
 ## More builds
 
-- **[Clipwise](https://github.com/CloudCorpRecords/cliqwise)** — MCP-first AI video clipping: submit a long video, get captioned vertical clips back, each moment scored for hook, story and payoff. Agents can drive the whole pipeline over MCP. Live: [clipwise.replit.app](https://clipwise.replit.app)
+- **[Clipwise](https://github.com/CloudCorpRecords/cliqwise)** — MCP-first AI video clipping: submit a long video, get captioned vertical clips back, each moment scored for hook, story and payoff. Agents can drive the whole pipeline over MCP.
 - **[SudoHired](https://github.com/CloudCorpRecords/sudohired)** — AI platform for automated technology recruiting
 - **TaskCato** — an accessible agent harness that lets everyday users run AI agents on projects and workflow automation
 - **Agentcies** — an AI agent platform for small businesses, with infrastructure for agent-to-agent communication
