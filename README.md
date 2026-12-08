@@ -1,16 +1,16 @@
 # 👋 Hi, I'm Rene Turcios
 
 
-**Vibe coder. Agent-native dev.** SF AI product builder and founder of **Xod**, **Clipwise**, and **[Internet of Things](https://github.com/CloudCorpRecords/internet-of-things)**: 1,000 open source tools, rebuilt from scratch as one verifiable tool layer for agents. I take an idea from prompt to shipped, tested, published software — solo, fast, in whatever lane the problem is in: full-stack product, MCP servers and agents, dev tools, security tooling, local/Mac AI, fine-tuning, data indexes, interactive demos.
+**Vibe coder. Agent-native dev.** SF AI product builder, founder of **Xod** and **[Internet of Things](https://github.com/CloudCorpRecords/internet-of-things)**, and creator of **[Underkeel](https://github.com/CloudCorpRecords/underkeel)**, a standalone local inference engine. The fleet is 1,000 open source tools, rebuilt from scratch as one verifiable tool layer for agents. I take an idea from prompt to shipped, tested, published software — solo, fast, in whatever lane the problem is in: full-stack product, MCP servers and agents, dev tools, security tooling, local/Mac AI, fine-tuning, data indexes, interactive demos.
 
 Agent-native is my discipline, not a shortcut: agents build with me, but nothing carries my name until it is tested, verified against the real thing, and shipped. The proof is below — every number is checkable.
 
 Replit Ambassador since September 2025 (top 1% Replit user). I also teach this way of building: 200+ hackathons, hands-on workshops across the Bay Area, 48 events hosted, and mentoring for non-technical founders.
 
-## 📈 The proof (Dec 1, 2026)
+## 📈 The proof (Dec 8, 2026)
 
 - **207 open-source PRs authored into other people's projects, 77 merged, 97 open** — every one vetted by my own tool first, every number checkable from [my pull requests](https://github.com/pulls?q=is%3Apr+author%3ACloudCorpRecords)
-- **Internet of Things: 1,013 tools built and parity-validated, 570 published and verified live** on GitHub, npm, GHCR and the MCP Registry (scoreboard as of Nov 30, 2026 — built and published are separate numbers on purpose, and the published count moves only on verified read-back)
+- **Internet of Things: 1,013 tools built and parity-validated, 702 published and verified live** on GitHub, npm, GHCR and the MCP Registry (scoreboard as of Dec 7, 2026 — built and published are separate numbers on purpose, and the published count moves only on verified read-back). The npm fleet stands at 37 live packages with 13,521 downloads in the last 30 days (Dec 6 snapshot)
 - **886 public repos** on this profile: the tool fleet, products, indexes, and prototypes I built to prove a point before an interview ever asked
 - **Greenlight: 1,288 tests, 33 MCP tools**, plus an [Agent Policy Index](https://cloudcorprecords.github.io/greenlight/policy.html) mapping how repos gate or ban agent contributions
 - **Xod v1.1.87** shipped and verified; **Greenlight v0.27.3** is the current release
@@ -83,9 +83,15 @@ I track every application and every open-source PR in public. The **[Job Search 
 </tr>
 </table>
 
+### [⚓ Underkeel](https://github.com/CloudCorpRecords/underkeel)
+
+**A standalone local inference engine and studio in one small native binary.** Underkeel runs stock GGUF models on Apple Silicon (Metal), NVIDIA (CUDA), and Vulkan, with an OpenAI and Ollama compatible server built in, and it is the inference layer that powers Xod. Current release: [v0.4.2](https://github.com/CloudCorpRecords/underkeel/releases/tag/v0.4.2). Measured on the shipped build (Dec 7 to 8, 2026): Qwen3-MoE 30B decode at 127.69 tok/s and Phi-4 mini at 139.85 tok/s on an M4, Phi-4 mini at 131.91 tok/s on a Razer Blade (RTX 3080 Ti Laptop), and Gemma 4 12B at 5.20 tok/s on a Steam Deck through the Vulkan megakernel build. The repo README keeps a dated, per-device scoreboard, losses included.
+
+`Rust` `Metal` `CUDA` `Vulkan` `GGUF`
+
 ### [🌐 Internet of Things](https://github.com/CloudCorpRecords/internet-of-things)
 
-**1,000 open tools, one builder, all verifiable.** Agents do their work through tools written by other people, and every tool is a door. I rebuilt that layer from scratch: one source of truth, one standard, everything open source, and every release verified against public surfaces I do not control (GitHub, npm, GHCR, the MCP Registry) before it counts. 1,013 tools built and parity-validated; 570 published and verified live as of the Nov 30, 2026 [public scoreboard](https://github.com/CloudCorpRecords/internet-of-things/blob/main/scoreboard.md), with the publish train still running. The claim is never trust me. The claim is verify it yourself: start with the [verification one-pager](https://github.com/CloudCorpRecords/internet-of-things/blob/main/verification-one-pager.md).
+**1,000 open tools, one builder, all verifiable.** Agents do their work through tools written by other people, and every tool is a door. I rebuilt that layer from scratch: one source of truth, one standard, everything open source, and every release verified against public surfaces I do not control (GitHub, npm, GHCR, the MCP Registry) before it counts. 1,013 tools built and parity-validated; 702 published and verified live as of the Dec 7, 2026 [public scoreboard](https://github.com/CloudCorpRecords/internet-of-things/blob/main/scoreboard.md), with the publish train still running. The claim is never trust me. The claim is verify it yourself: start with the [verification one-pager](https://github.com/CloudCorpRecords/internet-of-things/blob/main/verification-one-pager.md).
 
 `MCP` `TypeScript` `Python` `npm` `GHCR` `Supply Chain Security`
 
