@@ -13,7 +13,7 @@ Replit Ambassador since September 2025 (top 1% Replit user). I also teach this w
 - **Internet of Things: 1,013 tools built and parity-validated, 570 published and verified live** on GitHub, npm, GHCR and the MCP Registry (scoreboard as of Nov 30, 2026 — built and published are separate numbers on purpose, and the published count moves only on verified read-back)
 - **886 public repos** on this profile: the tool fleet, products, indexes, and prototypes I built to prove a point before an interview ever asked
 - **Greenlight: 1,288 tests, 33 MCP tools**, plus an [Agent Policy Index](https://cloudcorprecords.github.io/greenlight/policy.html) mapping how repos gate or ban agent contributions
-- **Xod v1.1.58** shipped and verified; **Greenlight v0.27.3** is the current release
+- **Xod v1.1.87** shipped and verified; **Greenlight v0.27.3** is the current release
 
 **Try the flagship in one command:** `npx @reneturcios/greenlight` — or `docker run --rm -i ghcr.io/cloudcorprecords/greenlight mcp`
 
@@ -62,7 +62,7 @@ I track every application and every open-source PR in public. The **[Job Search 
 
 <a href="https://github.com/CloudCorpRecords/xod"><img src="https://github.com/CloudCorpRecords/xod/raw/main/docs/media/moon.gif" width="160" alt="Xod's moon companion"></a>
 
-[**Download for Mac**](https://github.com/CloudCorpRecords/xod/releases/latest) (current release: [v1.1.58](https://github.com/CloudCorpRecords/xod/releases/tag/v1.1.58)) · [Contribute](https://github.com/CloudCorpRecords/xod/blob/main/.github/CONTRIBUTING.md) · [Discussions](https://github.com/CloudCorpRecords/xod/discussions) · [Roadmap](https://github.com/CloudCorpRecords/xod/blob/main/docs/ROADMAP.md)
+[**Download for Mac**](https://github.com/CloudCorpRecords/xod/releases/latest) (current release: [v1.1.87](https://github.com/CloudCorpRecords/xod/releases/tag/v1.1.87)) · [Contribute](https://github.com/CloudCorpRecords/xod/blob/main/.github/CONTRIBUTING.md) · [Discussions](https://github.com/CloudCorpRecords/xod/discussions) · [Roadmap](https://github.com/CloudCorpRecords/xod/blob/main/docs/ROADMAP.md)
 
 `Python` `Electron` `MCP` `MLX` `Ollama`
 
