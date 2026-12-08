@@ -69,25 +69,21 @@ I track every application and every open-source PR in public. The **[Job Search 
 </td>
 <td width="50%" valign="top">
 
-### [🚂 TrainerBoi](https://github.com/CloudCorpRecords/trainerboi)
+### [⚓ Underkeel](https://github.com/CloudCorpRecords/underkeel)
 
-**Train your own AI on your own computer.** A no-code desktop studio for fine-tuning LLMs on your NVIDIA GPU: guided training, a data doctor, SFT / LoRA / DPO / GRPO and more, no cloud needed.
+**A standalone local inference engine and studio in one small native binary.** It runs stock GGUF models on Apple Silicon (Metal), NVIDIA (CUDA), and Vulkan, with an OpenAI and Ollama compatible server built in, and it is the inference layer that powers Xod.
 
-<a href="https://github.com/CloudCorpRecords/trainerboi"><img src="https://github.com/CloudCorpRecords/trainerboi/raw/main/desktop/assets/icon.png" width="96" alt="TrainerBoi icon"></a>
+[**Download**](https://github.com/CloudCorpRecords/underkeel/releases/latest) (current release: [v0.4.2](https://github.com/CloudCorpRecords/underkeel/releases/tag/v0.4.2)) · [Good first issues](https://github.com/CloudCorpRecords/underkeel/labels/good%20first%20issue)
 
-[**Get started**](https://github.com/CloudCorpRecords/trainerboi#install) · [Contribute](https://github.com/CloudCorpRecords/trainerboi/blob/main/CONTRIBUTING.md) · [Discussions](https://github.com/CloudCorpRecords/trainerboi/discussions) · [Good first issues](https://github.com/CloudCorpRecords/trainerboi/labels/good%20first%20issue)
-
-`PyTorch` `Transformers` `TRL` `React` `Electron`
+`Rust` `Metal` `CUDA` `Vulkan` `GGUF`
 
 </td>
 </tr>
 </table>
 
-### [⚓ Underkeel](https://github.com/CloudCorpRecords/underkeel)
+### ⚓ Underkeel scoreboard
 
-**A standalone local inference engine and studio in one small native binary.** Underkeel runs stock GGUF models on Apple Silicon (Metal), NVIDIA (CUDA), and Vulkan, with an OpenAI and Ollama compatible server built in, and it is the inference layer that powers Xod. Current release: [v0.4.2](https://github.com/CloudCorpRecords/underkeel/releases/tag/v0.4.2). Measured on the shipped build (Dec 7 to 8, 2026): Qwen3-MoE 30B decode at 127.69 tok/s and Phi-4 mini at 139.85 tok/s on an M4, Phi-4 mini at 131.91 tok/s on a Razer Blade (RTX 3080 Ti Laptop), and Gemma 4 12B at 5.20 tok/s on a Steam Deck through the Vulkan megakernel build. The repo README keeps a dated, per-device scoreboard, losses included.
-
-`Rust` `Metal` `CUDA` `Vulkan` `GGUF`
+Measured on the shipped v0.4.2 build (Dec 7 to 8, 2026): Qwen3-MoE 30B decode at 127.69 tok/s and Phi-4 mini at 139.85 tok/s on an M4, Phi-4 mini at 131.91 tok/s on a Razer Blade (RTX 3080 Ti Laptop), and Gemma 4 12B at 5.20 tok/s on a Steam Deck through the Vulkan megakernel build. The repo README keeps a dated, per-device scoreboard, losses included.
 
 ### [🌐 Internet of Things](https://github.com/CloudCorpRecords/internet-of-things)
 
@@ -148,10 +144,10 @@ Validated in the open: the wave closed Round 4 SOLID with zero problems open and
 
 Both flagship projects are MIT-licensed and open to contributors of every level, including first-timers.
 
-- ⭐ **Star or watch** [Xod](https://github.com/CloudCorpRecords/xod) and [TrainerBoi](https://github.com/CloudCorpRecords/trainerboi) to follow along, and **follow me** here on GitHub for new builds.
-- 🐣 **Make your first PR** by picking a [good first issue in Xod](https://github.com/CloudCorpRecords/xod/labels/good%20first%20issue) or [in TrainerBoi](https://github.com/CloudCorpRecords/trainerboi/labels/good%20first%20issue). Comment on it and I'll help you get set up.
-- 💬 **Ask, share or suggest** in [Xod Discussions](https://github.com/CloudCorpRecords/xod/discussions) or [TrainerBoi Discussions](https://github.com/CloudCorpRecords/trainerboi/discussions).
-- 🐛 **Found a bug?** Open an issue on [Xod](https://github.com/CloudCorpRecords/xod/issues/new/choose) or [TrainerBoi](https://github.com/CloudCorpRecords/trainerboi/issues/new/choose).
+- ⭐ **Star or watch** [Xod](https://github.com/CloudCorpRecords/xod) and [Underkeel](https://github.com/CloudCorpRecords/underkeel) to follow along, and **follow me** here on GitHub for new builds.
+- 🐣 **Make your first PR** by picking a [good first issue in Xod](https://github.com/CloudCorpRecords/xod/labels/good%20first%20issue) or [in Underkeel](https://github.com/CloudCorpRecords/underkeel/labels/good%20first%20issue). Comment on it and I'll help you get set up.
+- 💬 **Ask, share or suggest** in [Xod Discussions](https://github.com/CloudCorpRecords/xod/discussions).
+- 🐛 **Found a bug?** Open an issue on [Xod](https://github.com/CloudCorpRecords/xod/issues/new/choose) or [Underkeel](https://github.com/CloudCorpRecords/underkeel/issues/new/choose).
 
 
 ## More builds
