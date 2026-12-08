@@ -152,7 +152,6 @@ Both flagship projects are MIT-licensed and open to contributors of every level,
 
 ## More builds
 
-- **[Clipwise](https://github.com/CloudCorpRecords/cliqwise)** — MCP-first AI video clipping: submit a long video, get captioned vertical clips back, each moment scored for hook, story and payoff. Agents can drive the whole pipeline over MCP.
 - **[SudoHired](https://github.com/CloudCorpRecords/sudohired)** — AI platform for automated technology recruiting
 - **TaskCato** — an accessible agent harness that lets everyday users run AI agents on projects and workflow automation
 - **Agentcies** — an AI agent platform for small businesses, with infrastructure for agent-to-agent communication
