@@ -9,7 +9,7 @@ Replit Ambassador since September 2025 (top 1% Replit user). I also teach this w
 
 ## 📈 The proof (Dec 8, 2026)
 
-- **216 open-source PRs authored into other people's projects, 83 merged, 95 open** — every one vetted by my own tool first, every number checkable from [my pull requests](https://github.com/pulls?q=is%3Apr+author%3ACloudCorpRecords)
+- **221 open-source PRs authored into other people's projects, 84 merged, 96 open** — every one vetted by my own tool first, every number checkable from [my pull requests](https://github.com/pulls?q=is%3Apr+author%3ACloudCorpRecords)
 - **Internet of Things: 1,013 tools built and parity-validated, 702 published and verified live** on GitHub, npm, GHCR and the MCP Registry (scoreboard as of Dec 7, 2026 — built and published are separate numbers on purpose, and the published count moves only on verified read-back). The npm fleet stands at 37 live packages with 13,521 downloads in the last 30 days (Dec 6 snapshot)
 - **886 public repos** on this profile: the tool fleet, products, indexes, and prototypes I built to prove a point before an interview ever asked
 - **Greenlight: 1,288 tests, 33 MCP tools**, plus an [Agent Policy Index](https://cloudcorprecords.github.io/greenlight/policy.html) mapping how repos gate or ban agent contributions
@@ -103,7 +103,7 @@ It also runs the pipeline after the verdict: claim comments with repo convention
 
 Newest: **PR Radar**, which clusters a repo's open PRs into duplicate and competing sets with a labeled keep heuristic (its first live run found two PRs closing the same issue that nobody had connected), and **PR Brief**, a one-screen verified brief for any PR: change shape, CI base-vs-head, findings classified against evidence. Plus the **Claim Protocol**, an open spec for claiming issues with expiring leases and a public queue, with a live [Claim Ledger](https://cloudcorprecords.github.io/claim-ledger/) and a [hosted pre-flight API](https://claim-api-wine.vercel.app). And optional **AI claim detection**: with a Fireworks key set, a cheap model reads the comments the patterns cannot parse and flags hidden claims with the quote as evidence (it can only ever make a verdict more careful, never more confident). Field data lives on the [Contribution Friction Index](https://cloudcorprecords.github.io/greenlight/) and the [Agent Policy Index](https://cloudcorprecords.github.io/greenlight/policy.html).
 
-Greenlight runs my own contribution campaign: 216 PRs authored into other people's projects so far, 83 merged, every one of them vetted by the tool first.
+Greenlight runs my own contribution campaign: 221 PRs authored into other people's projects so far, 84 merged, every one of them vetted by the tool first.
 
 `TypeScript` `MCP` `CLI` `GitHub API`
 
@@ -170,6 +170,7 @@ Both flagship projects are MIT-licensed and open to contributors of every level,
 - **Amazon EKS AMI (awslabs)**: [#2880](https://github.com/awslabs/amazon-eks-ami/pull/2880) (merged): nodeadm's setup-local-disks now formats the RAID arrays it created
 - **kotlinx.serialization (Kotlin)**: [#3312](https://github.com/Kotlin/kotlinx.serialization/pull/3312) (merged): CBOR now throws on truncated unknown byte and text strings skipped with ignoreUnknownKeys
 - **Nextcloud Calendar**: [#9165](https://github.com/nextcloud/calendar/pull/9165) (merged): Talk attendees are now resolved by email instead of display name
+- **Nextcloud user_oidc**: [#1683](https://github.com/nextcloud/user_oidc/pull/1683) (merged): Group provisioning wording moved from whitelist to allowlist
 - **repo2docker (jupyterhub)**: [#1585](https://github.com/jupyterhub/repo2docker/pull/1585) (merged): Swhid.fetch_directory now extracts downloaded tars through the tarfile data filter, so a crafted archive cannot write outside the output directory, with a regression test using an escaping tar member
 - **Docusaurus OpenAPI Docs (PaloAltoNetworks)**: [#1707](https://github.com/PaloAltoNetworks/docusaurus-openapi-docs/pull/1707) (merged): an auth scheme reused by OR security alternatives is deduped in the theme instead of rendered twice
 - **Firecrawl**: [#5141](https://github.com/firecrawl/firecrawl/pull/5141) (in review): fixed the map and extract search builders corrupting URLs by stripping `www.` from anywhere in the string instead of only the hostname, with a shared helper and unit tests for the corrupted cases
