@@ -9,7 +9,7 @@ Replit Ambassador since September 2025 (top 1% Replit user). I also teach this w
 
 ## 📈 The proof (Dec 8, 2026)
 
-- **222 open-source PRs authored into other people's projects, 85 merged, 96 open** — every one vetted by my own tool first, every number checkable from [my pull requests](https://github.com/pulls?q=is%3Apr+author%3ACloudCorpRecords)
+- **222 open-source PRs authored into other people's projects, 86 merged, 95 open** — every one vetted by my own tool first, every number checkable from [my pull requests](https://github.com/pulls?q=is%3Apr+author%3ACloudCorpRecords)
 - **Internet of Things: 1,013 tools built and parity-validated, 702 published and verified live** on GitHub, npm, GHCR and the MCP Registry (scoreboard as of Dec 7, 2026 — built and published are separate numbers on purpose, and the published count moves only on verified read-back). The npm fleet stands at 37 live packages with 13,521 downloads in the last 30 days (Dec 6 snapshot)
 - **886 public repos** on this profile: the tool fleet, products, indexes, and prototypes I built to prove a point before an interview ever asked
 - **Greenlight: 1,288 tests, 33 MCP tools**, plus an [Agent Policy Index](https://cloudcorprecords.github.io/greenlight/policy.html) mapping how repos gate or ban agent contributions
@@ -103,7 +103,7 @@ It also runs the pipeline after the verdict: claim comments with repo convention
 
 Newest: **PR Radar**, which clusters a repo's open PRs into duplicate and competing sets with a labeled keep heuristic (its first live run found two PRs closing the same issue that nobody had connected), and **PR Brief**, a one-screen verified brief for any PR: change shape, CI base-vs-head, findings classified against evidence. Plus the **Claim Protocol**, an open spec for claiming issues with expiring leases and a public queue, with a live [Claim Ledger](https://cloudcorprecords.github.io/claim-ledger/) and a [hosted pre-flight API](https://claim-api-wine.vercel.app). And optional **AI claim detection**: with a Fireworks key set, a cheap model reads the comments the patterns cannot parse and flags hidden claims with the quote as evidence (it can only ever make a verdict more careful, never more confident). Field data lives on the [Contribution Friction Index](https://cloudcorprecords.github.io/greenlight/) and the [Agent Policy Index](https://cloudcorprecords.github.io/greenlight/policy.html).
 
-Greenlight runs my own contribution campaign: 222 PRs authored into other people's projects so far, 85 merged, every one of them vetted by the tool first.
+Greenlight runs my own contribution campaign: 222 PRs authored into other people's projects so far, 86 merged, every one of them vetted by the tool first.
 
 `TypeScript` `MCP` `CLI` `GitHub API`
 
@@ -212,7 +212,7 @@ Both flagship projects are MIT-licensed and open to contributors of every level,
 - **Vedo (marcomusy)**: [#1317](https://github.com/marcomusy/vedo/pull/1317) (merged): fixed a merge() AttributeError when the first input is a raw vtkPolyData
 - **Ludusavi manifest (mtkennerly)**: [#85](https://github.com/mtkennerly/ludusavi-manifest/pull/85) (merged): manifest overrides can create new entries
 - **icloud-docker (mandarons)**: [#588](https://github.com/mandarons/icloud-docker/pull/588) (merged): CloudKit listing requests are now bounded with the default request timeout
-- **JSPrismarine**: [#2880](https://github.com/JSPrismarine/JSPrismarine/pull/2880), [#2883](https://github.com/JSPrismarine/JSPrismarine/pull/2883) (all merged): mcfunction code fences are highlighted in the docs, and `/clear` with a max count of 0 reports its count
+- **JSPrismarine**: [#2880](https://github.com/JSPrismarine/JSPrismarine/pull/2880), [#2883](https://github.com/JSPrismarine/JSPrismarine/pull/2883), [#4364](https://github.com/JSPrismarine/JSPrismarine/pull/4364) (all merged): mcfunction code fences are highlighted in the docs, `/clear` with a max count of 0 reports its count, and brigadier float arguments now enforce their min and max bounds
 - **Invoicerr**: [#924](https://github.com/invoicerr-app/invoicerr/pull/924) (merged): documents show what is still owed due this month as the current month expected
 - **Soundcraft (storytold)**: [#1026](https://github.com/storytold/soundcraft/pull/1026) (merged): deleting a track keeps a folder's input bus when surviving tracks route through it
 - **Obsidian Outliner (vslinko)**: [#616](https://github.com/vslinko/obsidian-outliner/pull/616) (merged): fixed the last bullet point left over when closing a list
